@@ -4,7 +4,7 @@ import jeu.Joueur;
 import jeu.Plateau;
 
 public class MonJoueur extends Joueur {
-
+/**/
     public MonJoueur(String sonNom) {
         super(sonNom);
     }
