@@ -87,7 +87,7 @@ public class Lanceur {
      *   option est prÃ©fÃ©rable si vous lancez plusieurs parties le mÃªme jour.</li>
      * </ul>
      */
-    public static final String LOG_REPERTOIRE = "/tmp";
+    public static final String LOG_REPERTOIRE = "C:/temp";
     public static final String LOG_PREFIXE = "maniholi";
     //public static final DateTimeFormatter LOG_FORMATEUR = DateTimeFormatter.ofPattern("yyyy-MM-dd");
     public static final DateTimeFormatter LOG_FORMATEUR = DateTimeFormatter.ofPattern("yyyy-MM-dd_HH-mm-ss");
