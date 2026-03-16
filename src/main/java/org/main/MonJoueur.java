@@ -11,11 +11,12 @@ import jeu.aetoile.Noeud;
 
 public class MonJoueur extends Joueur {
 
-    private static final int SEUIL_RESSOURCES_BASSES = 30;
-    private static final int SEUIL_RESSOURCES_CRITIQUES = 15;
+    private static final int ENERGIE_BASSE = 35;
+    private static final int ENERGIE_CRITIQUE = 18;
+    private static final int ENERGIE_MAX = 100;
 
-    private Point cibleMemoiree = null;
-    private TypeCible typeCibleMemoiree = null;
+    private Point cibleMemoiree;
+    private TypeCible typeCibleMemoiree;
 
     private enum TypeCible {
         RESSOURCE,
@@ -28,82 +29,83 @@ public class MonJoueur extends Joueur {
 
     @Override
     protected void debutDePartie(int nbTours) {
-        this.cibleMemoiree = null;
-        this.typeCibleMemoiree = null;
+        cibleMemoiree = null;
+        typeCibleMemoiree = null;
     }
 
     @Override
-    public Joueur.Action faitUneAction(Plateau etatDuJeu) {
+    public Joueur.Action faitUneAction(Plateau plateau) {
         Point maPosition = this.donnePosition();
-
         if (maPosition == null) {
             return Joueur.Action.RIEN;
         }
 
-        TypeCible typeVise = choisirTypeDeCible();
+        int energie = this.donneRessources();
+        TypeCible typeVise = choisirTypeDeCible(energie);
 
-        if (!cibleEncoreValable(etatDuJeu, maPosition, typeVise)) {
-            cibleMemoiree = choisirNouvelleCible(etatDuJeu, maPosition, typeVise);
-
-            if (cibleMemoiree == null) {
-                TypeCible secours = (typeVise == TypeCible.RESSOURCE)
-                        ? TypeCible.PRODUCTION
-                        : TypeCible.RESSOURCE;
-
-                cibleMemoiree = choisirNouvelleCible(etatDuJeu, maPosition, secours);
-
-                if (cibleMemoiree != null) {
-                    typeCibleMemoiree = secours;
-                }
-            } else {
-                typeCibleMemoiree = typeVise;
-            }
+        if (!cibleEncoreValable(plateau, maPosition, typeVise, energie)) {
+            memoriserNouvelleCible(plateau, maPosition, typeVise);
         }
 
         if (cibleMemoiree == null) {
-            return mouvementDeSecours(etatDuJeu, maPosition);
+            return mouvementDeSecours(plateau, maPosition);
         }
 
-        // CORRECTION IMPORTANTE :
-        // si on est déjà sur la cible, on ne bouge pas
         if (maPosition.equals(cibleMemoiree)) {
-            if (typeCibleMemoiree == TypeCible.RESSOURCE && this.donneRessources() < 100) {
+            if (typeCibleMemoiree == TypeCible.RESSOURCE && energie < ENERGIE_MAX) {
                 return Joueur.Action.RIEN;
             }
 
             cibleMemoiree = null;
             typeCibleMemoiree = null;
+
+            memoriserNouvelleCible(plateau, maPosition, choisirTypeDeCible(this.donneRessources()));
+
+            if (cibleMemoiree == null || maPosition.equals(cibleMemoiree)) {
+                return Joueur.Action.RIEN;
+            }
         }
 
-        Joueur.Action action = premiereActionVers(etatDuJeu, maPosition, cibleMemoiree);
-
+        Joueur.Action action = premiereActionVers(plateau, maPosition, cibleMemoiree);
         if (action != Joueur.Action.RIEN) {
             return action;
         }
 
-        return mouvementDeSecours(etatDuJeu, maPosition);
+        return mouvementDeSecours(plateau, maPosition);
     }
 
-    private TypeCible choisirTypeDeCible() {
-        int ressources = this.donneRessources();
+    private TypeCible choisirTypeDeCible(int energie) {
+        return energie <= ENERGIE_BASSE ? TypeCible.RESSOURCE : TypeCible.PRODUCTION;
+    }
 
-        if (ressources <= SEUIL_RESSOURCES_BASSES) {
-            return TypeCible.RESSOURCE;
+    private void memoriserNouvelleCible(Plateau plateau, Point depart, TypeCible typeVise) {
+        Point cible = choisirNouvelleCible(plateau, depart, typeVise);
+
+        if (cible != null) {
+            cibleMemoiree = cible;
+            typeCibleMemoiree = typeVise;
+            return;
         }
 
-        return TypeCible.PRODUCTION;
+        TypeCible secours = (typeVise == TypeCible.RESSOURCE)
+                ? TypeCible.PRODUCTION
+                : TypeCible.RESSOURCE;
+
+        cible = choisirNouvelleCible(plateau, depart, secours);
+        cibleMemoiree = cible;
+        typeCibleMemoiree = (cible == null) ? null : secours;
     }
 
-    private boolean cibleEncoreValable(Plateau plateau, Point maPosition, TypeCible typeSouhaite) {
+    private boolean cibleEncoreValable(Plateau plateau, Point maPosition, TypeCible typeSouhaite, int energie) {
         if (cibleMemoiree == null || typeCibleMemoiree == null) {
             return false;
         }
 
-        if (typeCibleMemoiree != typeSouhaite && this.donneRessources() <= SEUIL_RESSOURCES_CRITIQUES) {
+        if (!plateau.coordonneeValide(cibleMemoiree.x, cibleMemoiree.y)) {
             return false;
         }
 
-        if (!plateau.coordonneeValide(cibleMemoiree.x, cibleMemoiree.y)) {
+        if (typeCibleMemoiree != typeSouhaite && energie <= ENERGIE_CRITIQUE) {
             return false;
         }
 
@@ -123,10 +125,9 @@ public class MonJoueur extends Joueur {
     }
 
     private Point choisirNouvelleCible(Plateau plateau, Point depart, TypeCible type) {
-        if (type == TypeCible.RESSOURCE) {
-            return choisirMeilleureRessource(plateau, depart);
-        }
-        return choisirMeilleureProduction(plateau, depart);
+        return type == TypeCible.RESSOURCE
+                ? choisirMeilleureRessource(plateau, depart)
+                : choisirMeilleureProduction(plateau, depart);
     }
 
     private Point choisirMeilleureRessource(Plateau plateau, Point depart) {
@@ -134,7 +135,6 @@ public class MonJoueur extends Joueur {
                 plateau.cherche(depart, plateau.donneTaille(), Plateau.CHERCHE_RESSOURCE);
 
         List<Point> ressources = resultat.get(Plateau.CHERCHE_RESSOURCE);
-
         if (ressources == null || ressources.isEmpty()) {
             return null;
         }
@@ -149,11 +149,10 @@ public class MonJoueur extends Joueur {
             }
 
             int distance = chemin.size();
-
-            int score = 1000 - (distance * 20);
+            int score = 1200 - distance * 25;
 
             if (distance == 0) {
-                score += 200;
+                score += 300;
             }
 
             if (score > meilleurScore) {
@@ -170,7 +169,6 @@ public class MonJoueur extends Joueur {
                 plateau.cherche(depart, plateau.donneTaille(), Plateau.CHERCHE_PRODUCTION);
 
         List<Point> productions = resultat.get(Plateau.CHERCHE_PRODUCTION);
-
         if (productions == null || productions.isEmpty()) {
             return null;
         }
@@ -194,18 +192,26 @@ public class MonJoueur extends Joueur {
             }
 
             int distance = chemin.size();
-            int score = 1000 - (distance * 15);
+            int score = 1500 - distance * 18;
 
             if (libre) {
-                score += 120;
+                score += 220;
             }
 
             if (pasAMoi) {
-                score += 60;
+                score += 100;
             }
 
             if (distance == 0) {
-                score += 250;
+                score += 300;
+            }
+
+            if (distance > 12) {
+                score -= 120;
+            }
+
+            if (distance > 18) {
+                score -= 200;
             }
 
             if (score > meilleurScore) {
@@ -259,7 +265,7 @@ public class MonJoueur extends Joueur {
                 continue;
             }
 
-            int score = 1000 - (chemin.size() * 20);
+            int score = 1000 - chemin.size() * 20 + evaluerCase(voisin, plateau);
 
             if (score > meilleurScore) {
                 meilleurScore = score;
@@ -282,18 +288,52 @@ public class MonJoueur extends Joueur {
                 new Point(depart.x, depart.y + 1)
         );
 
+        Point meilleurVoisin = null;
+        int meilleurScore = Integer.MIN_VALUE;
+
         for (Point voisin : voisins) {
             if (!plateau.coordonneeValide(voisin.x, voisin.y)) {
                 continue;
             }
 
-            if (plateau.joueurPeutAllerIci(voisin.x, voisin.y, true, false)) {
-                return convertirEnAction(depart, voisin);
+            if (!plateau.joueurPeutAllerIci(voisin.x, voisin.y, true, false)) {
+                continue;
+            }
+
+            int score = evaluerCase(voisin, plateau);
+
+            if (score > meilleurScore) {
+                meilleurScore = score;
+                meilleurVoisin = voisin;
             }
         }
 
-        return Joueur.Action.RIEN;
+        if (meilleurVoisin == null) {
+            return Joueur.Action.RIEN;
+        }
+
+        return convertirEnAction(depart, meilleurVoisin);
     }
+
+    private int evaluerCase(Point p, Plateau plateau) {
+        int score = 0;
+        int contenu = plateau.donneContenuCelluleSansJoueur(p.x, p.y);
+
+        if (Plateau.contientUneUniteDeRessourcage(contenu)) {
+            score += 80;
+        }
+
+        if (Plateau.contientUneUniteDeProductionLibre(contenu)) {
+            score += 120;
+        }
+
+        if (Plateau.contientUneUniteDeProductionQuiNeLuiAppartientPas(this, contenu)) {
+            score += 60;
+        }
+
+        return score;
+    }
+
     private Joueur.Action convertirEnAction(Point depart, Point arrivee) {
         int dx = arrivee.x - depart.x;
         int dy = arrivee.y - depart.y;
