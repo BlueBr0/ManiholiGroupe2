@@ -1,4 +1,4 @@
-package org.example;
+package org.main;
 
 /**
  * Exemple d'utilisation du JAR Maniholi.jar
