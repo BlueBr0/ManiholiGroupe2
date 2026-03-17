@@ -13,7 +13,6 @@ import java.util.HashMap;
 
 import gui.FenetreDeJeu;
 import jeu.Joueur;
-import jeu.JoueurHumain;
 import jeu.MaitreDuJeu;
 import jeu.Plateau;
 import jeu.aetoile.Noeud;
@@ -47,7 +46,7 @@ public class Lanceur {
      *  Vous pouvez positionner sa valeur Ã  false, si vous
      *  ne voulez plus voir s'afficher le logo au lancement.
      */
-    public static final boolean LOGO_ACTIF = true;
+    public static final boolean LOGO_ACTIF = false;
 
     /**
      * Rayon autour de la case cliquÃ©e pour rechercher et afficher dans la console
@@ -113,11 +112,11 @@ public class Lanceur {
          * --- GÃ©nÃ©ration du plateau ---                  *
          * Vous pouvez utiliser le plateau de votre choix *
          * ************************************************/
-        //final Plateau plateau = Plateau.generePlateauTournoi(); // un plateau alÃ©atoire de tournoi
-        //final Plateau plateau = Plateau.generePlateauAleatoire(100, 10, 8, 8, 20); // un plateau alÃ©atoire 20x20 pour une partie de 100 tours, 32 moulins, 32 oliveraies et 80 rochers
-        //final Plateau plateau = Plateau.generePlateauAleatoire(1200, 10, 8, 8, 20); // un plateau alÃ©atoire 20x20 pour une partie de 1200 tours, 32 moulins, 32 oliveraies et 80 rochers
+        final Plateau plateau = Plateau.generePlateauTournoi(); // un plateau alÃ©atoire de tournoi
+        //final Plateau plateau = Plateau.generePlateauAleatoire(1000, 10, 8, 8, 20); // un plateau alÃ©atoire 20x20 pour une partie de 100 tours, 32 moulins, 32 oliveraies et 80 rochers
+        //final Plateau plateau = Plateau.generePlateauAleatoire(1000, 10, 8, 8, 20); // un plateau alÃ©atoire 20x20 pour une partie de 1200 tours, 32 moulins, 32 oliveraies et 80 rochers
         //final Plateau plateau = new Plateau(300, Plateau.TEXTE_PLATEAU_ANORMAL_8x8_1); // un plateau prÃ©dÃ©fini 8x8 de test
-        final Plateau plateau = new Plateau(1000, Plateau.TEXTE_PLATEAU_ENONCE); // le plateau 20x20 de l'Ã©noncÃ© pour une partie de 1000 tours
+        //final Plateau plateau = new Plateau(1000, Plateau.TEXTE_PLATEAU_ENONCE); // le plateau 20x20 de l'Ã©noncÃ© pour une partie de 1000 tours
 
         /* ***********************************
          * --- CrÃ©ation du maitre de jeu --- *
@@ -136,7 +135,19 @@ public class Lanceur {
          * non ajoutÃ©s explicitement sont ajoutÃ©s comme des instances   *
          * de Joueur, c'est-Ã -dire des joueurs Ã  dÃ©placement alÃ©atoire. *
          * **************************************************************/
-        jeu.metJoueurEnPosition(0, new MonJoueur("Cesar")); // un joueur spÃ©cifique
+        //jeu.metJoueurEnPosition(0, new MonJoueurCombinedStrategy("Combined"));
+        //jeu.metJoueurEnPosition(1, new MonJoueurRentabilite("RentaMan"));
+        //jeu.metJoueurEnPosition(1, new MonJoueurEnergyFirst("Energy"));
+        //jeu.metJoueurEnPosition(0, new MonJoueurGreedy("Greedy"));
+        jeu.metJoueurEnPosition(1, new MonJoueurTelio("Télio"));
+        jeu.metJoueurEnPosition(0, new MonJoueurCombinedStrategy("Combined"));
+
+        //AJOUT DE JOEURS POUR TEST :
+
+        //jeu.metJoueurEnPosition(1, new MonJoueur("Cesar2"));
+        //jeu.metJoueurEnPosition(2, new MonJoueur("Cesar3"));
+        //jeu.metJoueurEnPosition(3, new MonJoueur("Cesar4"));
+
         //jeu.metJoueurEnPosition(1, new JoueurHumain("Panisse",fenetre)); // un joueur humain
         //jeu.metJoueurEnPosition(2, new Joueur("Escartefigue")); // un joueur Ã  dÃ©placement alÃ©atoire
         //jeu.metJoueurEnPosition(3, new Joueur("M. Brun")); // un joueur Ã  dÃ©placement alÃ©atoire
