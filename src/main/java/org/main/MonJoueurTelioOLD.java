@@ -9,7 +9,7 @@ import jeu.Joueur;
 import jeu.Plateau;
 import jeu.aetoile.Noeud;
 
-public class MonJoueurTelio extends Joueur {
+public class MonJoueurTelioOLD extends Joueur {
 
     private static final int ENERGIE_BASSE = 35;
     private static final int ENERGIE_CRITIQUE = 18;
@@ -23,7 +23,7 @@ public class MonJoueurTelio extends Joueur {
         PRODUCTION
     }
 
-    public MonJoueurTelio(String sonNom) {
+    public MonJoueurTelioOLD(String sonNom) {
         super(sonNom);
     }
 

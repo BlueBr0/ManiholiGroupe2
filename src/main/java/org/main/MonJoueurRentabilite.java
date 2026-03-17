@@ -7,6 +7,9 @@ import jeu.aetoile.Noeud;
 import java.awt.*;
 import java.util.ArrayList;
 
+/**
+ * Stratégie basée sur à quel point il est rentable de se rendre vers un moulin en particulier
+ **/
 public class MonJoueurRentabilite extends Joueur {
 
     /** Coût en énergie nécessaire pour capturer un moulin. */

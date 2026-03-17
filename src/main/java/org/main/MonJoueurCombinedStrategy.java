@@ -10,6 +10,9 @@ import java.util.ArrayList;
 import static jeu.Plateau.*;
 import static jeu.Plateau.ENDROIT_PRODUCTION_J4;
 
+/**
+ * Stratégie basée sur la Greedy, EnergyFirst et Rentabilitée
+ **/
 public class MonJoueurCombinedStrategy extends Joueur {
 
     /** Seuil d'énergie déclenchant une recharge d'urgence. */
@@ -25,13 +28,13 @@ public class MonJoueurCombinedStrategy extends Joueur {
     private static final int SEUIL_ENERGIE_BAS = 45;
 
     /**
-     * Rayon (distance euclidienne) pour considérer une oliveraie « proche »
+     * Rayon (distance euclidienne, utilisant la classe Point) pour considérer une oliveraie proche
      * lors de la recharge préventive.
      */
     private static final int RAYON_OLIVERAIE_PROCHE = 6;
 
     /**
-     * Rayon (distance euclidienne) pour considérer un moulin possédé comme
+     * Rayon (distance euclidienne, utilisant la classe Point) pour considérer un moulin possédé comme
      * « à portée » et éviter la recharge préventive.
      */
     private static final int RAYON_MOULIN_PROCHE = 8;
@@ -41,10 +44,6 @@ public class MonJoueurCombinedStrategy extends Joueur {
     public MonJoueurCombinedStrategy(String nom) {
         super(nom);
     }
-
-    // -------------------------------------------------------------------------
-    // Point d'entrée
-    // -------------------------------------------------------------------------
 
     /**
      * {@inheritDoc}
@@ -61,10 +60,6 @@ public class MonJoueurCombinedStrategy extends Joueur {
         }
     }
 
-    // -------------------------------------------------------------------------
-    // Stratégie principale
-    // -------------------------------------------------------------------------
-
     /**
      * Stratégie combinée à quatre phases (voir Javadoc de classe).
      *
@@ -72,34 +67,30 @@ public class MonJoueurCombinedStrategy extends Joueur {
      * @return l'action à effectuer ce tour
      */
     public Action stratCombined(Plateau etatDuJeu) {
-        Point maPos         = this.donnePosition();
-        int   energie       = this.donneRessources();
-        int   toursRestants = etatDuJeu.donneNombreDeTours() - etatDuJeu.donneTourCourant();
+        Point maPos = this.donnePosition();
+        int energie = this.donneRessources();
+        int toursRestants = etatDuJeu.donneNombreDeTours() - etatDuJeu.donneTourCourant();
 
-        // Phase 1 : énergie critique → recharge d'urgence
+        // Scénario 1 : énergie critique → recharge d'urgence
         if (energie <= SEUIL_ENERGIE_CRITIQUE) {
             Action action = routeManager.allerVersOliveraie(maPos, etatDuJeu, this);
             if (action != Action.RIEN) return action;
         }
 
-        // Phase 2 : fin de partie → stratégie greedy
+        // Scénario 2 : fin de partie → stratégie greedy
         if (toursRestants <= SEUIL_FIN_PARTIE) {
             return stratGreedy(maPos, etatDuJeu);
         }
 
-        // Phase 3 : énergie basse sans moulin possédé proche → recharge préventive
+        // Scénario 3 : énergie basse sans moulin possédé proche → recharge préventive
         if (energie <= SEUIL_ENERGIE_BAS) {
             Action action = rechargePreventiveSiNecessaire(maPos, etatDuJeu);
             if (action != Action.RIEN) return action;
         }
 
-        // Phase 4 : phase normale → moulin le plus rentable
+        // Scénario 4 : phase normale → moulin le plus rentable
         return allerVersMoulinLePlusRentable(maPos, toursRestants, etatDuJeu);
     }
-
-    // -------------------------------------------------------------------------
-    // Phases de la stratégie
-    // -------------------------------------------------------------------------
 
     /**
      * Stratégie greedy de fin de partie : se dirige vers le moulin non possédé
@@ -121,7 +112,7 @@ public class MonJoueurCombinedStrategy extends Joueur {
         if (moulins.isEmpty()) return Action.RIEN;
 
         int   masqueCible  = getMasqueProduction();
-        Point cible        = null;
+        Point cible = null;
         int   longueurMin  = Integer.MAX_VALUE;
 
         for (Point p : moulins) {
@@ -175,7 +166,7 @@ public class MonJoueurCombinedStrategy extends Joueur {
         ArrayList<Point> moulins = routeManager.donneMoulins(maPos, etatDuJeu);
         if (moulins.isEmpty()) return Action.RIEN;
 
-        Point  cible         = null;
+        Point cible = null;
         double meilleurScore = Double.NEGATIVE_INFINITY;
 
         for (Point p : moulins) {
@@ -194,10 +185,6 @@ public class MonJoueurCombinedStrategy extends Joueur {
         if (cible == null) return Action.RIEN;
         return routeManager.cheminVersAction(maPos, etatDuJeu.donneCheminEntre(maPos, cible));
     }
-
-    // -------------------------------------------------------------------------
-    // Méthodes privées utilitaires
-    // -------------------------------------------------------------------------
 
     /**
      * Retourne {@code true} si au moins un moulin possédé par ce joueur se trouve

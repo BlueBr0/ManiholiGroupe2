@@ -12,13 +12,8 @@ import java.util.HashMap;
 import static jeu.Plateau.*;
 
 /**
- * Le joueur de l'Ã©quipe ???.
- *
- * Un joueur dont la stratÃ©gie de jeu est dÃ©finie par
- * {@link #faitUneAction(Plateau) }, Ã  tester dans le {@link Lanceur} du jeu.
- *
- * @author ???
- */
+ * Stratégie primaire basée sur la collecte de moulins
+ **/
 public class MonJoueurGreedy extends Joueur {
 
     /** Coût en énergie nécessaire pour capturer un moulin. */
@@ -30,9 +25,6 @@ public class MonJoueurGreedy extends Joueur {
         super(sonNom);
     }
 
-    // -------------------------------------------------------------------------
-    // Point d'entrée
-    // -------------------------------------------------------------------------
 
     /**
      * {@inheritDoc}
@@ -48,10 +40,6 @@ public class MonJoueurGreedy extends Joueur {
             return Action.RIEN;
         }
     }
-
-    // -------------------------------------------------------------------------
-    // Stratégie
-    // -------------------------------------------------------------------------
 
     /**
      * Stratégie gloutonne : capture le moulin non possédé le plus proche (A*).
@@ -83,9 +71,6 @@ public class MonJoueurGreedy extends Joueur {
         return routeManager.cheminVersAction(maPos, etatDuJeu.donneCheminEntre(maPos, cible));
     }
 
-    // -------------------------------------------------------------------------
-    // Méthodes privées utilitaires
-    // -------------------------------------------------------------------------
 
     /**
      * Retourne {@code true} si l'énergie courante est inférieure au coût d'un moulin.

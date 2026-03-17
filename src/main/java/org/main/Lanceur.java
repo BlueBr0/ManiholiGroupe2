@@ -135,7 +135,8 @@ public class Lanceur {
          * non ajoutÃ©s explicitement sont ajoutÃ©s comme des instances   *
          * de Joueur, c'est-Ã -dire des joueurs Ã  dÃ©placement alÃ©atoire. *
          * **************************************************************/
-        jeu.metJoueurEnPosition(0, new MonJoueurCombinedStrategy("Combined"));
+        //jeu.metJoueurEnPosition(0, new MonJoueurCombinedStrategy("Combined"));
+        jeu.metJoueurEnPosition(0, new MonJoueurCombinedStrategyAmelioree("Combined"));
         //jeu.metJoueurEnPosition(1, new MonJoueurRentabilite("RentaMan"));
         //jeu.metJoueurEnPosition(1, new MonJoueurEnergyFirst("Energy"));
         //jeu.metJoueurEnPosition(0, new MonJoueurGreedy("Greedy"));

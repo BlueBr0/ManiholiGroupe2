@@ -9,9 +9,11 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 
+/**
+ * Classe d'utilitaire servant plusieurs stratégies
+ **/
 public class Utility {
 
-    //Rayon de vision maximal utilisé pour scanner le plateau;
     private static final int RAYON_MAX = 45;
 
     public Joueur.Action cheminVersAction(Point pos, ArrayList<Noeud> chemin) {

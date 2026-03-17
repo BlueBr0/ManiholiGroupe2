@@ -38,7 +38,7 @@ import java.util.HashMap;
  *
  * @author Équipe
  */
-public class MonJoueur_Legacy extends Joueur {
+public class MonJoueur_LegacyOLD extends Joueur {
 
     // =========================================================
     // Seuils de décision (en points d'énergie)
@@ -63,7 +63,7 @@ public class MonJoueur_Legacy extends Joueur {
     // Constructeur
     // =========================================================
 
-    public MonJoueur_Legacy(String sonNom) {
+    public MonJoueur_LegacyOLD(String sonNom) {
         super(sonNom);
     }
 

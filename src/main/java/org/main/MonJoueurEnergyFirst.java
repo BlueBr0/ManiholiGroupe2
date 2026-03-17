@@ -6,6 +6,9 @@ import jeu.Plateau;
 import java.awt.*;
 import java.util.ArrayList;
 
+/**
+ * Stratégie basée sur l'énergie
+ **/
 public class MonJoueurEnergyFirst extends Joueur {
 
     /** Seuil d'énergie en dessous duquel le joueur se rend immédiatement à une oliveraie. */
