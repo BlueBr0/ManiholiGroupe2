@@ -1,0 +1,1164 @@
+
+Tour 0.0: Le joueur Cesar (bleu,B=0,E=100) a joué HAUT vers [1,5]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 0.1: Le joueur Joueur1 (vert,B=0,E=100) a joué HAUT vers [18,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 0.2: Le joueur Joueur2 (rouge,B=0,E=100) a joué BAS vers [1,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 0.3: Le joueur Joueur3 (jaune,B=0,E=100) a joué DROITE vers [19,13]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 1.0: Le joueur Cesar (bleu,B=0,E=99) a joué HAUT vers [1,4]=0x10
+Cesar a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 1.1: Le joueur Joueur1 (vert,B=0,E=99) a joué HAUT vers [18,4]=0x10
+Joueur1 a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 1.2: Le joueur Joueur2 (rouge,B=0,E=99) a joué DROITE vers [2,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 1.3: Le joueur Joueur3 (jaune,B=0,E=99) a joué GAUCHE vers [18,13]=0x4
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 2.0: Le joueur Cesar (bleu,B=1,E=79) a joué DROITE vers [2,5]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 2.1: Le joueur Joueur1 (vert,B=1,E=79) a joué HAUT vers [18,4]=0x30
+Il gère déjà ce moulin !!!
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 2.2: Le joueur Joueur2 (rouge,B=0,E=98) a joué HAUT vers [2,13]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 2 point(s) d'énergie.
+Tour 2.3: Le joueur Joueur3 (jaune,B=0,E=98) a joué BAS vers [18,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 3.0: Le joueur Cesar (bleu,B=2,E=78) a joué HAUT vers [2,4]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 3.1: Le joueur Joueur1 (vert,B=2,E=79) a joué DROITE vers [19,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 3.2: Le joueur Joueur2 (rouge,B=0,E=100) a joué DROITE vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 3.3: Le joueur Joueur3 (jaune,B=0,E=97) a joué DROITE vers [19,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 4.0: Le joueur Cesar (bleu,B=3,E=77) a joué DROITE vers [3,4]=0x10
+Cesar a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 4.1: Le joueur Joueur1 (vert,B=3,E=78) a joué GAUCHE vers [18,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 4.2: Le joueur Joueur2 (rouge,B=0,E=90) a joué DROITE vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 4.3: Le joueur Joueur3 (jaune,B=0,E=96) a joué DROITE en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 5.0: Le joueur Cesar (bleu,B=5,E=57) a joué BAS vers [2,5]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 5.1: Le joueur Joueur1 (vert,B=4,E=77) a joué BAS vers [18,6]=0x2
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 5.2: Le joueur Joueur2 (rouge,B=0,E=80) a joué BAS vers [2,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 5.3: Le joueur Joueur3 (jaune,B=0,E=86) a joué DROITE en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 6.0: Le joueur Cesar (bleu,B=7,E=56) a joué DROITE vers [3,5]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 6.1: Le joueur Joueur1 (vert,B=5,E=76) a joué GAUCHE vers [17,6]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 10 point(s) d'énergie.
+Tour 6.2: Le joueur Joueur2 (rouge,B=0,E=79) a joué RIEN vers [2,14]=0x4200
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 6.3: Le joueur Joueur3 (jaune,B=0,E=76) a joué HAUT vers [19,13]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 7.0: Le joueur Cesar (bleu,B=9,E=55) a joué DROITE vers [4,5]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 7.1: Le joueur Joueur1 (vert,B=5,E=86) a joué BAS vers [17,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 7.2: Le joueur Joueur2 (rouge,B=0,E=79) a joué DROITE vers [3,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 7.3: Le joueur Joueur3 (jaune,B=0,E=75) a joué HAUT vers [19,12]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 8.0: Le joueur Cesar (bleu,B=11,E=54) a joué BAS vers [4,6]=0x10
+Cesar a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 3 bouteille(s) d'huile.
+Tour 8.1: Le joueur Joueur1 (vert,B=6,E=85) a joué BAS vers [17,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 8.2: Le joueur Joueur2 (rouge,B=0,E=78) a joué HAUT vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 8.3: Le joueur Joueur3 (jaune,B=0,E=65) a joué BAS vers [19,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 9.0: Le joueur Cesar (bleu,B=14,E=34) a joué HAUT vers [4,4]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 3 bouteille(s) d'huile.
+Tour 9.1: Le joueur Joueur1 (vert,B=7,E=84) a joué DROITE vers [18,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 9.2: Le joueur Joueur2 (rouge,B=0,E=68) a joué GAUCHE vers [2,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 9.3: Le joueur Joueur3 (jaune,B=0,E=64) a joué HAUT vers [19,13]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 10.0: Le joueur Cesar (bleu,B=17,E=33) a joué DROITE vers [5,4]=0x10
+Cesar a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 4 bouteille(s) d'huile.
+Tour 10.1: Le joueur Joueur1 (vert,B=8,E=83) a joué GAUCHE vers [17,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 10.2: Le joueur Joueur2 (rouge,B=0,E=67) a joué GAUCHE vers [1,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 10.3: Le joueur Joueur3 (jaune,B=0,E=63) a joué BAS vers [19,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 11.0: Le joueur Cesar (bleu,B=21,E=13) a joué BAS vers [4,5]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 4 bouteille(s) d'huile.
+Tour 11.1: Le joueur Joueur1 (vert,B=9,E=82) a joué HAUT vers [17,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 11.2: Le joueur Joueur2 (rouge,B=0,E=66) a joué BAS vers [1,15]=0x10
+Joueur2 a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 11.3: Le joueur Joueur3 (jaune,B=0,E=62) a joué GAUCHE vers [18,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 12.0: Le joueur Cesar (bleu,B=25,E=12) a joué DROITE vers [5,5]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 4 bouteille(s) d'huile.
+Tour 12.1: Le joueur Joueur1 (vert,B=10,E=81) a joué DROITE vers [18,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 12.2: Le joueur Joueur2 (rouge,B=1,E=46) a joué GAUCHE vers [0,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 12.3: Le joueur Joueur3 (jaune,B=0,E=61) a joué HAUT vers [18,13]=0x4
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 13.0: Le joueur Cesar (bleu,B=29,E=11) a joué BAS vers [5,6]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 4 bouteille(s) d'huile.
+Tour 13.1: Le joueur Joueur1 (vert,B=11,E=80) a joué BAS vers [18,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 13.2: Le joueur Joueur2 (rouge,B=2,E=45) a joué HAUT vers [0,13]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 13.3: Le joueur Joueur3 (jaune,B=0,E=60) a joué BAS vers [18,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 14.0: Le joueur Cesar (bleu,B=33,E=10) a joué DROITE vers [6,6]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 4 bouteille(s) d'huile.
+Tour 14.1: Le joueur Joueur1 (vert,B=12,E=79) a joué DROITE vers [19,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 14.2: Le joueur Joueur2 (rouge,B=3,E=44) a joué GAUCHE en dehors du plateau ! =0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 14.3: Le joueur Joueur3 (jaune,B=0,E=59) a joué GAUCHE vers [17,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 15.0: Le joueur Cesar (bleu,B=37,E=9) a joué BAS vers [6,7]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 4 bouteille(s) d'huile.
+Tour 15.1: Le joueur Joueur1 (vert,B=13,E=78) a joué DROITE en dehors du plateau ! =0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 15.2: Le joueur Joueur2 (rouge,B=4,E=34) a joué BAS vers [0,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 15.3: Le joueur Joueur3 (jaune,B=0,E=58) a joué BAS vers [17,15]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 16.0: Le joueur Cesar (bleu,B=41,E=8) a joué BAS vers [6,8]=0x0
+Cesar a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 4 bouteille(s) d'huile.
+Tour 16.1: Le joueur Joueur1 (vert,B=14,E=68) a joué RIEN vers [19,8]=0x4100
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 16.2: Le joueur Joueur2 (rouge,B=5,E=33) a joué GAUCHE en dehors du plateau ! =0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 16.3: Le joueur Joueur3 (jaune,B=0,E=57) a joué HAUT vers [17,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 17.0: Le joueur Cesar (bleu,B=45,E=7) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 17.1: Le joueur Joueur1 (vert,B=15,E=68) a joué HAUT vers [19,7]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 17.2: Le joueur Joueur2 (rouge,B=6,E=23) a joué HAUT vers [0,13]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 17.3: Le joueur Joueur3 (jaune,B=0,E=56) a joué GAUCHE vers [16,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 18.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 18.1: Le joueur Joueur1 (vert,B=16,E=58) a joué BAS vers [19,9]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 18.2: Le joueur Joueur2 (rouge,B=7,E=22) a joué BAS vers [0,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 18.3: Le joueur Joueur3 (jaune,B=0,E=55) a joué DROITE vers [17,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 19.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 19.1: Le joueur Joueur1 (vert,B=17,E=48) a joué DROITE en dehors du plateau ! =0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 19.2: Le joueur Joueur2 (rouge,B=8,E=21) a joué HAUT vers [0,13]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 19.3: Le joueur Joueur3 (jaune,B=0,E=54) a joué HAUT vers [17,13]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 10 point(s) d'énergie.
+Tour 20.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 20.1: Le joueur Joueur1 (vert,B=18,E=38) a joué DROITE en dehors du plateau ! =0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 20.2: Le joueur Joueur2 (rouge,B=9,E=20) a joué BAS vers [0,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 20.3: Le joueur Joueur3 (jaune,B=0,E=64) a joué BAS vers [17,14]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 21.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 21.1: Le joueur Joueur1 (vert,B=19,E=28) a joué GAUCHE vers [18,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 21.2: Le joueur Joueur2 (rouge,B=10,E=19) a joué DROITE vers [1,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 21.3: Le joueur Joueur3 (jaune,B=0,E=63) a joué BAS vers [17,15]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 22.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 22.1: Le joueur Joueur1 (vert,B=20,E=27) a joué DROITE vers [19,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 22.2: Le joueur Joueur2 (rouge,B=11,E=18) a joué HAUT vers [1,13]=0x3
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 22.3: Le joueur Joueur3 (jaune,B=0,E=62) a joué BAS vers [17,16]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 23.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 23.1: Le joueur Joueur1 (vert,B=21,E=26) a joué GAUCHE vers [18,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 23.2: Le joueur Joueur2 (rouge,B=12,E=17) a joué HAUT vers [1,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 23.3: Le joueur Joueur3 (jaune,B=0,E=61) a joué GAUCHE vers [16,16]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 24.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 24.1: Le joueur Joueur1 (vert,B=22,E=25) a joué HAUT vers [18,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 24.2: Le joueur Joueur2 (rouge,B=13,E=16) a joué DROITE vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 24.3: Le joueur Joueur3 (jaune,B=0,E=60) a joué GAUCHE vers [15,16]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 25.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 25.1: Le joueur Joueur1 (vert,B=23,E=24) a joué DROITE vers [19,7]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 25.2: Le joueur Joueur2 (rouge,B=14,E=15) a joué BAS vers [2,13]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 20 point(s) d'énergie.
+Tour 25.3: Le joueur Joueur3 (jaune,B=0,E=59) a joué GAUCHE vers [14,16]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 26.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 26.1: Le joueur Joueur1 (vert,B=24,E=14) a joué DROITE vers [19,7]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 26.2: Le joueur Joueur2 (rouge,B=14,E=35) a joué HAUT vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 26.3: Le joueur Joueur3 (jaune,B=0,E=58) a joué BAS vers [14,17]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 27.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 27.1: Le joueur Joueur1 (vert,B=25,E=4) a joué GAUCHE vers [17,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 27.2: Le joueur Joueur2 (rouge,B=15,E=34) a joué BAS vers [2,13]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 20 point(s) d'énergie.
+Tour 27.3: Le joueur Joueur3 (jaune,B=0,E=57) a joué DROITE vers [15,17]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 28.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 28.1: Le joueur Joueur1 (vert,B=26,E=3) a joué BAS vers [17,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 28.2: Le joueur Joueur2 (rouge,B=15,E=54) a joué DROITE vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 28.3: Le joueur Joueur3 (jaune,B=0,E=47) a joué BAS vers [14,18]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 29.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 29.1: Le joueur Joueur1 (vert,B=27,E=2) a joué BAS vers [17,9]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 2 point(s) d'énergie en se cognant.
+Tour 29.2: Le joueur Joueur2 (rouge,B=16,E=44) a joué BAS vers [2,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 29.3: Le joueur Joueur3 (jaune,B=0,E=46) a joué GAUCHE vers [13,18]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 30.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 30.1: Le joueur Joueur1 (vert,B=27,E=0) a joué HAUT vers [17,7]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 30.2: Le joueur Joueur2 (rouge,B=17,E=43) a joué GAUCHE vers [1,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 30.3: Le joueur Joueur3 (jaune,B=0,E=45) a joué HAUT vers [13,17]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 20 point(s) d'énergie.
+Tour 31.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 31.1: Le joueur Joueur1 (vert,B=27,E=0) a joué HAUT vers [17,6]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 20 point(s) d'énergie.
+Tour 31.2: Le joueur Joueur2 (rouge,B=18,E=42) a joué HAUT vers [1,13]=0x3
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 31.3: Le joueur Joueur3 (jaune,B=0,E=65) a joué DROITE vers [14,17]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 32.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 32.1: Le joueur Joueur1 (vert,B=27,E=20) a joué GAUCHE vers [16,6]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 32.2: Le joueur Joueur2 (rouge,B=19,E=41) a joué GAUCHE vers [0,13]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 32.3: Le joueur Joueur3 (jaune,B=0,E=64) a joué BAS vers [14,18]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 33.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 33.1: Le joueur Joueur1 (vert,B=28,E=10) a joué DROITE vers [18,6]=0x2
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 33.2: Le joueur Joueur2 (rouge,B=20,E=40) a joué DROITE vers [1,13]=0x3
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 33.3: Le joueur Joueur3 (jaune,B=0,E=63) a joué RIEN vers [14,18]=0x4300
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 34.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 34.1: Le joueur Joueur1 (vert,B=29,E=9) a joué BAS vers [18,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 34.2: Le joueur Joueur2 (rouge,B=21,E=39) a joué BAS vers [1,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 34.3: Le joueur Joueur3 (jaune,B=0,E=63) a joué BAS vers [14,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 20 point(s) d'énergie.
+Tour 35.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 35.1: Le joueur Joueur1 (vert,B=30,E=8) a joué DROITE vers [19,7]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 8 point(s) d'énergie en se cognant.
+Tour 35.2: Le joueur Joueur2 (rouge,B=22,E=38) a joué BAS vers [1,15]=0x40
+Il gère déjà ce moulin !!!
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 35.3: Le joueur Joueur3 (jaune,B=0,E=83) a joué DROITE vers [15,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 36.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 36.1: Le joueur Joueur1 (vert,B=30,E=0) a joué DROITE vers [19,7]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 0 point(s) d'énergie en se cognant.
+Tour 36.2: Le joueur Joueur2 (rouge,B=23,E=38) a joué DROITE vers [2,14]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 36.3: Le joueur Joueur3 (jaune,B=0,E=73) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 37.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 37.1: Le joueur Joueur1 (vert,B=30,E=0) a joué DROITE vers [19,7]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 0 point(s) d'énergie en se cognant.
+Tour 37.2: Le joueur Joueur2 (rouge,B=24,E=37) a joué HAUT vers [2,13]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 20 point(s) d'énergie.
+Tour 37.3: Le joueur Joueur3 (jaune,B=0,E=63) a joué HAUT vers [14,18]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 38.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 38.1: Le joueur Joueur1 (vert,B=30,E=0) a joué BAS vers [18,8]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 38.2: Le joueur Joueur2 (rouge,B=24,E=57) a joué HAUT vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 38.3: Le joueur Joueur3 (jaune,B=0,E=62) a joué DROITE vers [15,18]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 39.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 39.1: Le joueur Joueur1 (vert,B=30,E=0) a joué GAUCHE vers [17,8]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 39.2: Le joueur Joueur2 (rouge,B=25,E=56) a joué GAUCHE vers [1,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 39.3: Le joueur Joueur3 (jaune,B=0,E=61) a joué BAS vers [15,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 40.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 40.1: Le joueur Joueur1 (vert,B=30,E=0) a joué HAUT vers [17,7]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 40.2: Le joueur Joueur2 (rouge,B=26,E=55) a joué GAUCHE vers [0,12]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 40.3: Le joueur Joueur3 (jaune,B=0,E=51) a joué DROITE vers [16,18]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 49 point(s) d'énergie.
+Tour 41.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 41.1: Le joueur Joueur1 (vert,B=30,E=0) a joué BAS vers [17,8]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 41.2: Le joueur Joueur2 (rouge,B=27,E=45) a joué DROITE vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 41.3: Le joueur Joueur3 (jaune,B=0,E=100) a joué BAS vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 0 point(s) d'énergie.
+Tour 42.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 42.1: Le joueur Joueur1 (vert,B=30,E=0) a joué GAUCHE vers [16,8]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 60 point(s) d'énergie.
+Tour 42.2: Le joueur Joueur2 (rouge,B=28,E=44) a joué DROITE vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 42.3: Le joueur Joueur3 (jaune,B=0,E=100) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 43.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 43.1: Le joueur Joueur1 (vert,B=30,E=60) a joué DROITE vers [17,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 43.2: Le joueur Joueur2 (rouge,B=29,E=43) a joué GAUCHE vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 43.3: Le joueur Joueur3 (jaune,B=0,E=90) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 44.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 44.1: Le joueur Joueur1 (vert,B=31,E=59) a joué HAUT vers [17,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 44.2: Le joueur Joueur2 (rouge,B=30,E=42) a joué HAUT vers [2,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 44.3: Le joueur Joueur3 (jaune,B=0,E=89) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 45.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 45.1: Le joueur Joueur1 (vert,B=32,E=58) a joué BAS vers [17,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 45.2: Le joueur Joueur2 (rouge,B=31,E=41) a joué BAS vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 45.3: Le joueur Joueur3 (jaune,B=0,E=79) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 21 point(s) d'énergie.
+Tour 46.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 46.1: Le joueur Joueur1 (vert,B=33,E=57) a joué BAS vers [17,9]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 46.2: Le joueur Joueur2 (rouge,B=32,E=40) a joué BAS vers [2,13]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 60 point(s) d'énergie.
+Tour 46.3: Le joueur Joueur3 (jaune,B=0,E=100) a joué GAUCHE vers [15,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 47.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 47.1: Le joueur Joueur1 (vert,B=34,E=47) a joué DROITE vers [18,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 47.2: Le joueur Joueur2 (rouge,B=32,E=100) a joué HAUT vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 47.3: Le joueur Joueur3 (jaune,B=0,E=90) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 48.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 48.1: Le joueur Joueur1 (vert,B=35,E=46) a joué DROITE vers [19,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 48.2: Le joueur Joueur2 (rouge,B=33,E=99) a joué DROITE vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 48.3: Le joueur Joueur3 (jaune,B=0,E=80) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 49.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 49.1: Le joueur Joueur1 (vert,B=36,E=45) a joué DROITE en dehors du plateau ! =0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 49.2: Le joueur Joueur2 (rouge,B=34,E=98) a joué BAS vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 49.3: Le joueur Joueur3 (jaune,B=0,E=79) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 50.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 50.1: Le joueur Joueur1 (vert,B=37,E=35) a joué GAUCHE vers [18,8]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 50.2: Le joueur Joueur2 (rouge,B=35,E=88) a joué BAS vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 50.3: Le joueur Joueur3 (jaune,B=0,E=69) a joué DROITE vers [18,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 51.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 51.1: Le joueur Joueur1 (vert,B=38,E=34) a joué HAUT vers [18,7]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 51.2: Le joueur Joueur2 (rouge,B=36,E=78) a joué BAS vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 51.3: Le joueur Joueur3 (jaune,B=0,E=59) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 41 point(s) d'énergie.
+Tour 52.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 52.1: Le joueur Joueur1 (vert,B=39,E=33) a joué HAUT vers [18,6]=0x2
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 52.2: Le joueur Joueur2 (rouge,B=37,E=68) a joué GAUCHE vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 52.3: Le joueur Joueur3 (jaune,B=0,E=100) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 53.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 53.1: Le joueur Joueur1 (vert,B=40,E=32) a joué HAUT vers [18,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 53.2: Le joueur Joueur2 (rouge,B=38,E=67) a joué BAS vers [2,13]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 33 point(s) d'énergie.
+Tour 53.3: Le joueur Joueur3 (jaune,B=0,E=99) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 54.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 54.1: Le joueur Joueur1 (vert,B=41,E=31) a joué DROITE vers [19,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 54.2: Le joueur Joueur2 (rouge,B=38,E=100) a joué GAUCHE vers [1,13]=0x3
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 54.3: Le joueur Joueur3 (jaune,B=0,E=89) a joué DROITE vers [18,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 55.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 55.1: Le joueur Joueur1 (vert,B=42,E=30) a joué GAUCHE vers [18,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 55.2: Le joueur Joueur2 (rouge,B=39,E=99) a joué HAUT vers [1,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 55.3: Le joueur Joueur3 (jaune,B=0,E=79) a joué DROITE vers [18,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 56.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 56.1: Le joueur Joueur1 (vert,B=43,E=29) a joué DROITE vers [19,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 56.2: Le joueur Joueur2 (rouge,B=40,E=98) a joué HAUT vers [1,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 56.3: Le joueur Joueur3 (jaune,B=0,E=69) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 31 point(s) d'énergie.
+Tour 57.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 57.1: Le joueur Joueur1 (vert,B=44,E=28) a joué DROITE en dehors du plateau ! =0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 57.2: Le joueur Joueur2 (rouge,B=41,E=97) a joué HAUT vers [1,10]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 57.3: Le joueur Joueur3 (jaune,B=0,E=100) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 58.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 58.1: Le joueur Joueur1 (vert,B=45,E=18) a joué GAUCHE vers [18,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 58.2: Le joueur Joueur2 (rouge,B=42,E=87) a joué HAUT vers [1,10]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 58.3: Le joueur Joueur3 (jaune,B=0,E=99) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 59.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 59.1: Le joueur Joueur1 (vert,B=46,E=17) a joué BAS vers [18,6]=0x2
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 59.2: Le joueur Joueur2 (rouge,B=43,E=77) a joué DROITE vers [2,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 59.3: Le joueur Joueur3 (jaune,B=0,E=89) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 60.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 60.1: Le joueur Joueur1 (vert,B=47,E=16) a joué DROITE vers [19,6]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 60.2: Le joueur Joueur2 (rouge,B=44,E=76) a joué DROITE vers [3,11]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 20 point(s) d'énergie.
+Tour 60.3: Le joueur Joueur3 (jaune,B=0,E=79) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 61.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 61.1: Le joueur Joueur1 (vert,B=48,E=15) a joué GAUCHE vers [18,6]=0x2
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 61.2: Le joueur Joueur2 (rouge,B=44,E=96) a joué GAUCHE vers [2,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 61.3: Le joueur Joueur3 (jaune,B=0,E=69) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 62.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 62.1: Le joueur Joueur1 (vert,B=49,E=14) a joué GAUCHE vers [17,6]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 20 point(s) d'énergie.
+Tour 62.2: Le joueur Joueur2 (rouge,B=45,E=95) a joué RIEN vers [2,11]=0x4200
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 62.3: Le joueur Joueur3 (jaune,B=0,E=59) a joué DROITE vers [18,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 63.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 63.1: Le joueur Joueur1 (vert,B=49,E=34) a joué HAUT vers [17,5]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 63.2: Le joueur Joueur2 (rouge,B=46,E=95) a joué DROITE vers [3,11]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 5 point(s) d'énergie.
+Tour 63.3: Le joueur Joueur3 (jaune,B=0,E=49) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 20 point(s) d'énergie.
+Tour 64.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 64.1: Le joueur Joueur1 (vert,B=50,E=33) a joué HAUT vers [17,4]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 64.2: Le joueur Joueur2 (rouge,B=46,E=100) a joué BAS vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 64.3: Le joueur Joueur3 (jaune,B=0,E=69) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 65.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 65.1: Le joueur Joueur1 (vert,B=51,E=32) a joué GAUCHE vers [16,4]=0x10
+Joueur1 a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 65.2: Le joueur Joueur2 (rouge,B=47,E=99) a joué HAUT vers [3,11]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 1 point(s) d'énergie.
+Tour 65.3: Le joueur Joueur3 (jaune,B=0,E=68) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 20 point(s) d'énergie.
+Tour 66.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 66.1: Le joueur Joueur1 (vert,B=53,E=12) a joué HAUT vers [17,3]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 66.2: Le joueur Joueur2 (rouge,B=47,E=100) a joué BAS vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 66.3: Le joueur Joueur3 (jaune,B=0,E=88) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 67.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 67.1: Le joueur Joueur1 (vert,B=55,E=11) a joué HAUT vers [17,2]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 67.2: Le joueur Joueur2 (rouge,B=48,E=99) a joué DROITE vers [4,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 67.3: Le joueur Joueur3 (jaune,B=0,E=87) a joué RIEN vers [17,19]=0x4300
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 68.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 68.1: Le joueur Joueur1 (vert,B=57,E=10) a joué RIEN vers [17,2]=0x4100
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 68.2: Le joueur Joueur2 (rouge,B=49,E=98) a joué DROITE vers [5,12]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 1 bouteille(s) d'huile.
+Tour 68.3: Le joueur Joueur3 (jaune,B=0,E=87) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 69.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 69.1: Le joueur Joueur1 (vert,B=59,E=10) a joué BAS vers [17,3]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 69.2: Le joueur Joueur2 (rouge,B=50,E=88) a joué BAS vers [4,13]=0x10
+Joueur2 a perdu 20 point(s) d'énergie en gérant ce nouveau moulin.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 69.3: Le joueur Joueur3 (jaune,B=0,E=77) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 20 point(s) d'énergie.
+Tour 70.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 70.1: Le joueur Joueur1 (vert,B=61,E=9) a joué GAUCHE vers [16,3]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 70.2: Le joueur Joueur2 (rouge,B=52,E=68) a joué BAS vers [4,13]=0x40
+Il gère déjà ce moulin !!!
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 70.3: Le joueur Joueur3 (jaune,B=0,E=97) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 71.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 71.1: Le joueur Joueur1 (vert,B=63,E=8) a joué GAUCHE vers [15,3]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 71.2: Le joueur Joueur2 (rouge,B=54,E=68) a joué GAUCHE vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 71.3: Le joueur Joueur3 (jaune,B=0,E=96) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 72.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 72.1: Le joueur Joueur1 (vert,B=65,E=7) a joué GAUCHE vers [14,3]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 72.2: Le joueur Joueur2 (rouge,B=56,E=67) a joué DROITE vers [4,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 72.3: Le joueur Joueur3 (jaune,B=0,E=86) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 73.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 73.1: Le joueur Joueur1 (vert,B=67,E=6) a joué HAUT vers [14,2]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 73.2: Le joueur Joueur2 (rouge,B=58,E=66) a joué HAUT vers [4,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 73.3: Le joueur Joueur3 (jaune,B=0,E=76) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 74.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 74.1: Le joueur Joueur1 (vert,B=69,E=5) a joué HAUT vers [14,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 74.2: Le joueur Joueur2 (rouge,B=60,E=65) a joué DROITE vers [5,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 74.3: Le joueur Joueur3 (jaune,B=0,E=66) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 75.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 75.1: Le joueur Joueur1 (vert,B=71,E=4) a joué DROITE vers [15,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 75.2: Le joueur Joueur2 (rouge,B=62,E=64) a joué GAUCHE vers [4,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 75.3: Le joueur Joueur3 (jaune,B=0,E=56) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 76.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 76.1: Le joueur Joueur1 (vert,B=73,E=3) a joué HAUT vers [15,0]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 3 point(s) d'énergie en se cognant.
+Tour 76.2: Le joueur Joueur2 (rouge,B=64,E=63) a joué BAS vers [4,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 76.3: Le joueur Joueur3 (jaune,B=0,E=46) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 77.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 77.1: Le joueur Joueur1 (vert,B=73,E=0) a joué GAUCHE vers [14,1]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 77.2: Le joueur Joueur2 (rouge,B=66,E=62) a joué HAUT vers [4,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 77.3: Le joueur Joueur3 (jaune,B=0,E=36) a joué HAUT vers [17,18]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 78.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 78.1: Le joueur Joueur1 (vert,B=73,E=0) a joué DROITE vers [15,1]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 78.2: Le joueur Joueur2 (rouge,B=68,E=61) a joué DROITE vers [5,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 78.3: Le joueur Joueur3 (jaune,B=0,E=26) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 79.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 79.1: Le joueur Joueur1 (vert,B=73,E=0) a joué HAUT vers [15,0]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 0 point(s) d'énergie en se cognant.
+Tour 79.2: Le joueur Joueur2 (rouge,B=70,E=60) a joué GAUCHE vers [4,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 79.3: Le joueur Joueur3 (jaune,B=0,E=16) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 20 point(s) d'énergie.
+Tour 80.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 80.1: Le joueur Joueur1 (vert,B=73,E=0) a joué GAUCHE vers [14,1]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 80.2: Le joueur Joueur2 (rouge,B=72,E=59) a joué BAS vers [4,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 80.3: Le joueur Joueur3 (jaune,B=0,E=36) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 81.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 81.1: Le joueur Joueur1 (vert,B=73,E=0) a joué HAUT vers [14,0]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 10 point(s) d'énergie.
+Tour 81.2: Le joueur Joueur2 (rouge,B=74,E=58) a joué BAS vers [4,13]=0x40
+Il gère déjà ce moulin !!!
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 81.3: Le joueur Joueur3 (jaune,B=0,E=35) a joué DROITE vers [18,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 82.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 82.1: Le joueur Joueur1 (vert,B=73,E=10) a joué DROITE vers [15,0]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Tour 82.2: Le joueur Joueur2 (rouge,B=76,E=58) a joué RIEN vers [4,12]=0x4200
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 82.3: Le joueur Joueur3 (jaune,B=0,E=25) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 10 point(s) d'énergie.
+Tour 83.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 83.1: Le joueur Joueur1 (vert,B=73,E=0) a joué BAS vers [14,1]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 83.2: Le joueur Joueur2 (rouge,B=78,E=58) a joué GAUCHE vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 83.3: Le joueur Joueur3 (jaune,B=0,E=35) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 84.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 84.1: Le joueur Joueur1 (vert,B=73,E=0) a joué BAS vers [14,2]=0x0
+Joueur1 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 84.2: Le joueur Joueur2 (rouge,B=80,E=57) a joué BAS vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 84.3: Le joueur Joueur3 (jaune,B=0,E=25) a joué GAUCHE vers [15,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 85.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 85.1: Le joueur Joueur1 (vert,B=73,E=0) a joué GAUCHE vers [13,2]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 10 point(s) d'énergie.
+Tour 85.2: Le joueur Joueur2 (rouge,B=82,E=47) a joué BAS vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 85.3: Le joueur Joueur3 (jaune,B=0,E=15) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 86.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 86.1: Le joueur Joueur1 (vert,B=73,E=10) a joué BAS vers [13,3]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 10 point(s) d'énergie.
+Tour 86.2: Le joueur Joueur2 (rouge,B=84,E=37) a joué HAUT vers [3,11]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 10 point(s) d'énergie.
+Tour 86.3: Le joueur Joueur3 (jaune,B=0,E=14) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 87.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 87.1: Le joueur Joueur1 (vert,B=73,E=20) a joué DROITE vers [14,3]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 87.2: Le joueur Joueur2 (rouge,B=84,E=47) a joué BAS vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 87.3: Le joueur Joueur3 (jaune,B=0,E=4) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 4 point(s) d'énergie en se cognant.
+Tour 88.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 88.1: Le joueur Joueur1 (vert,B=75,E=19) a joué GAUCHE vers [13,3]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 10 point(s) d'énergie.
+Tour 88.2: Le joueur Joueur2 (rouge,B=86,E=46) a joué GAUCHE vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 88.3: Le joueur Joueur3 (jaune,B=0,E=0) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 10 point(s) d'énergie.
+Tour 89.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 89.1: Le joueur Joueur1 (vert,B=75,E=29) a joué HAUT vers [13,2]=0x1000
+Joueur1 : Je me promène dans l'oliveraie !
+Joueur1 a récupéré 10 point(s) d'énergie.
+Tour 89.2: Le joueur Joueur2 (rouge,B=88,E=45) a joué GAUCHE vers [1,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 89.3: Le joueur Joueur3 (jaune,B=0,E=10) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 10 point(s) d'énergie en se cognant.
+Tour 90.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 90.1: Le joueur Joueur1 (vert,B=75,E=39) a joué HAUT vers [13,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 90.2: Le joueur Joueur2 (rouge,B=90,E=44) a joué HAUT vers [1,11]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 90.3: Le joueur Joueur3 (jaune,B=0,E=0) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 0 point(s) d'énergie en se cognant.
+Tour 91.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 91.1: Le joueur Joueur1 (vert,B=77,E=38) a joué GAUCHE vers [12,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 91.2: Le joueur Joueur2 (rouge,B=92,E=43) a joué HAUT vers [1,10]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 91.3: Le joueur Joueur3 (jaune,B=0,E=0) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 0 point(s) d'énergie en se déplaçant.
+Tour 92.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 92.1: Le joueur Joueur1 (vert,B=79,E=37) a joué BAS vers [12,2]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 92.2: Le joueur Joueur2 (rouge,B=94,E=33) a joué BAS vers [1,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 92.3: Le joueur Joueur3 (jaune,B=0,E=0) a joué BAS en dehors du plateau ! =0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 0 point(s) d'énergie en se cognant.
+Tour 93.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 93.1: Le joueur Joueur1 (vert,B=81,E=27) a joué HAUT vers [12,0]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 93.2: Le joueur Joueur2 (rouge,B=96,E=32) a joué DROITE vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 93.3: Le joueur Joueur3 (jaune,B=0,E=0) a joué DROITE vers [18,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 0 point(s) d'énergie en se cognant.
+Tour 94.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 94.1: Le joueur Joueur1 (vert,B=83,E=26) a joué DROITE vers [13,0]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 94.2: Le joueur Joueur2 (rouge,B=98,E=31) a joué GAUCHE vers [1,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 94.3: Le joueur Joueur3 (jaune,B=0,E=0) a joué DROITE vers [18,19]=0x2000
+Joueur3 : Aïe !
+Joueur3 a perdu 0 point(s) d'énergie en se cognant.
+Tour 95.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 95.1: Le joueur Joueur1 (vert,B=85,E=25) a joué BAS vers [13,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 95.2: Le joueur Joueur2 (rouge,B=100,E=30) a joué DROITE vers [2,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 95.3: Le joueur Joueur3 (jaune,B=0,E=0) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 10 point(s) d'énergie.
+Tour 96.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 96.1: Le joueur Joueur1 (vert,B=87,E=24) a joué GAUCHE vers [12,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 96.2: Le joueur Joueur2 (rouge,B=102,E=29) a joué DROITE vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 96.3: Le joueur Joueur3 (jaune,B=0,E=10) a joué RIEN vers [16,19]=0x5300
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 10 point(s) d'énergie.
+Tour 97.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 97.1: Le joueur Joueur1 (vert,B=89,E=23) a joué DROITE vers [13,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 97.2: Le joueur Joueur2 (rouge,B=104,E=28) a joué HAUT vers [3,11]=0x1000
+Joueur2 : Je me promène dans l'oliveraie !
+Joueur2 a récupéré 10 point(s) d'énergie.
+Tour 97.3: Le joueur Joueur3 (jaune,B=0,E=20) a joué DROITE vers [17,19]=0x0
+Joueur3 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 0 bouteille(s) d'huile.
+Tour 98.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 98.1: Le joueur Joueur1 (vert,B=91,E=22) a joué GAUCHE vers [12,1]=0x0
+Joueur1 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 98.2: Le joueur Joueur2 (rouge,B=104,E=38) a joué BAS vers [3,12]=0x0
+Joueur2 a perdu 1 point(s) d'énergie en se déplaçant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 98.3: Le joueur Joueur3 (jaune,B=0,E=19) a joué GAUCHE vers [16,19]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 10 point(s) d'énergie.
+Tour 99.0: Le joueur Cesar (bleu,B=45,E=0) a joué BAS vers [6,9]=0x10
+Il n'a pas assez de point(s) d'énergie pour gérer ce moulin; il perd toutes ses ressources.
+Tour 99.1: Le joueur Joueur1 (vert,B=93,E=21) a joué GAUCHE vers [11,1]=0x2000
+Joueur1 : Aïe !
+Joueur1 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 99.2: Le joueur Joueur2 (rouge,B=106,E=37) a joué BAS vers [3,13]=0x2000
+Joueur2 : Aïe !
+Joueur2 a perdu 10 point(s) d'énergie en se cognant.
+Ses moulins lui rapportent 2 bouteille(s) d'huile.
+Tour 99.3: Le joueur Joueur3 (jaune,B=0,E=29) a joué HAUT vers [16,18]=0x1000
+Joueur3 : Je me promène dans l'oliveraie !
+Joueur3 a récupéré 10 point(s) d'énergie.

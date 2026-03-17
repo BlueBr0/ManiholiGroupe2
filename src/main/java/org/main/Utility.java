@@ -11,109 +11,55 @@ import java.util.HashMap;
 
 public class Utility {
 
+    //Rayon de vision maximal utilisé pour scanner le plateau;
     private static final int RAYON_MAX = 45;
 
-    public Joueur.Action cheminVersAction(Point pos, ArrayList<Noeud> chemin){
+    public Joueur.Action cheminVersAction(Point pos, ArrayList<Noeud> chemin) {
+        if (chemin == null || chemin.isEmpty()) return Joueur.Action.RIEN;
 
-        if(chemin == null || chemin.isEmpty()) return Joueur.Action.RIEN;
+        Noeud prochain = trouverProchainNoeud(pos, chemin);
+        if (prochain == null) return Joueur.Action.RIEN;
 
-        Noeud prochain = null;
-        for(Noeud n : chemin){
-            if(n.getX() != pos.x || n.getY() != pos.y){
-                prochain = n;
-                break;
-            }
-        }
-
-        if(prochain == null) return Joueur.Action.RIEN;
-
-        int dx = prochain.getX() - pos.x;
-        int dy = prochain.getY() - pos.y;
-
-        if(dx < 0) return Joueur.Action.GAUCHE;
-        if(dx > 0) return Joueur.Action.DROITE;
-        if(dy < 0) return Joueur.Action.HAUT;
-        if(dy > 0) return Joueur.Action.BAS;
-
-        return Joueur.Action.RIEN;
+        return directionVers(pos, prochain);
     }
 
-    public Joueur.Action allerVersOliveraie(Point pos, Plateau etatDuJeu, Joueur joueur){
+    public Joueur.Action allerVersOliveraie(Point pos, Plateau plateau, Joueur joueur) {
+        ArrayList<Point> oliveraies = donneOliveraies(pos, plateau);
+        if (oliveraies.isEmpty()) return Joueur.Action.RIEN;
 
-        ArrayList<Joueur> autresJoueurs = donneAutresJoueurs(etatDuJeu, joueur);
+        Point cible = trouverPointLePlusProcheParchemin(pos, oliveraies, plateau);
+        if (cible == null) return Joueur.Action.RIEN;
 
-        ArrayList<Noeud> joueursObstacles = new ArrayList<>();
-
-        for(Joueur j : autresJoueurs){
-            joueursObstacles.add(new Noeud(j.donnePosition().x,j.donnePosition().y));
-        }
-
-
-
-        ArrayList<Point> oliveraies = donneOliveraies(pos,etatDuJeu);
-
-        if(oliveraies.isEmpty()) return Joueur.Action.RIEN;
-
-        Point cible = null;
-        int longueurMin = Integer.MAX_VALUE;
-
-        for(Point p : oliveraies){
-            ArrayList<Noeud> chemin = etatDuJeu.donneCheminEntre(pos,p);
-
-            if(chemin != null && chemin.size() < longueurMin){
-                longueurMin = chemin.size();
-                cible = p;
-            }
-
-        }
-
-        if(cible == null) return Joueur.Action.RIEN;
-
-        return cheminVersAction(pos, etatDuJeu.donneCheminEntre(pos,cible));
-
+        return cheminVersAction(pos, plateau.donneCheminEntre(pos, cible));
     }
 
-    public ArrayList<Joueur> donneAutresJoueurs(Plateau etatDuJeu, Joueur joueur){
-        //Récupérer les joueurs :
-        Joueur[] joueursList = etatDuJeu.donneJoueurs();
-        ArrayList<Joueur> joueursArrayList = new ArrayList<>();
-
-        joueursArrayList.addAll(Arrays.asList(joueursList));
-
-        System.out.println("#######JOUEURS#######");
-        joueursArrayList.removeIf(j -> j.donneNom().equals(joueur.donneNom()));
-        for(Joueur j : joueursArrayList){
-            System.out.println(j.donneNom());
-        }
-        System.out.println("#####################");
-
-        return joueursArrayList;
+    public ArrayList<Joueur> donneAutresJoueurs(Plateau plateau, Joueur joueur) {
+        ArrayList<Joueur> tous = new ArrayList<>(Arrays.asList(plateau.donneJoueurs()));
+        tous.removeIf(j -> j.donneNom().equals(joueur.donneNom()));
+        return tous;
     }
 
-    public ArrayList<Point> donneOliveraies(Point pos, Plateau etatDuJeu){
-
-        HashMap<Integer,ArrayList<Point>> scan = etatDuJeu.cherche(pos,RAYON_MAX,Plateau.CHERCHE_RESSOURCE);
-
-        ArrayList<Point> oliveraies = scan.get(Plateau.CHERCHE_RESSOURCE);
-
-        return (oliveraies != null) ? oliveraies : new ArrayList<>();
-
-    }
-
-    public ArrayList<Point> donneMoulins(Point maPos, Plateau etatDuJeu) {
+    public ArrayList<Point> donneOliveraies(Point pos, Plateau plateau) {
         HashMap<Integer, ArrayList<Point>> scan =
-                etatDuJeu.cherche(maPos, RAYON_MAX, Plateau.CHERCHE_PRODUCTION);
+                plateau.cherche(pos, RAYON_MAX, Plateau.CHERCHE_RESSOURCE);
+        ArrayList<Point> oliveraies = scan.get(Plateau.CHERCHE_RESSOURCE);
+        return (oliveraies != null) ? oliveraies : new ArrayList<>();
+    }
+
+    public ArrayList<Point> donneMoulins(Point pos, Plateau plateau) {
+        HashMap<Integer, ArrayList<Point>> scan =
+                plateau.cherche(pos, RAYON_MAX, Plateau.CHERCHE_PRODUCTION);
         ArrayList<Point> moulins = scan.get(Plateau.CHERCHE_PRODUCTION);
         return (moulins != null) ? moulins : new ArrayList<>();
     }
 
-    public Point trouverOliverateProche(Point pos, Plateau etatDuJeu,int rayonMax){
+    public Point trouverOliveraieProche(Point pos, Plateau plateau, int rayonMax) {
         Point plusProche = null;
         double distanceMin = Double.MAX_VALUE;
 
-        for(Point p : donneOliveraies(pos,etatDuJeu)){
+        for (Point p : donneOliveraies(pos, plateau)) {
             double distance = pos.distance(p);
-            if(distance <= rayonMax && distance < distanceMin){
+            if (distance <= rayonMax && distance < distanceMin) {
                 distanceMin = distance;
                 plusProche = p;
             }
@@ -121,11 +67,46 @@ public class Utility {
         return plusProche;
     }
 
-    public boolean estAMoi(Plateau etatDuJeu, Point p, Joueur j) {
-        int contenu      = etatDuJeu.donneContenuCellule(p.x, p.y);
+    public boolean estAMoi(Plateau plateau, Point p, Joueur joueur) {
+        int contenu      = plateau.donneContenuCellule(p.x, p.y);
         int proprietaire = Plateau.donneUtilisateurDeLUniteDeProduction(contenu);
-        // donneUtilisateurDeLUniteDeProduction renvoie rang+1 pour le joueur propriétaire
-        return proprietaire == (j.donneRang() + 1);
+        // donneUtilisateurDeLUniteDeProduction retourne rang+1 pour le propriétaire
+        return proprietaire == (joueur.donneRang() + 1);
+    }
+
+    private Noeud trouverProchainNoeud(Point pos, ArrayList<Noeud> chemin) {
+        for (Noeud n : chemin) {
+            if (n.getX() != pos.x || n.getY() != pos.y) return n;
+        }
+        return null;
+    }
+
+    private Joueur.Action directionVers(Point source, Noeud cible) {
+        int dx = cible.getX() - source.x;
+        int dy = cible.getY() - source.y;
+
+        if (dx < 0) return Joueur.Action.GAUCHE;
+        if (dx > 0) return Joueur.Action.DROITE;
+        if (dy < 0) return Joueur.Action.HAUT;
+        if (dy > 0) return Joueur.Action.BAS;
+
+        return Joueur.Action.RIEN;
+    }
+
+    private Point trouverPointLePlusProcheParchemin(Point pos,
+                                                    ArrayList<Point> points,
+                                                    Plateau plateau) {
+        Point cible = null;
+        int longueurMin = Integer.MAX_VALUE;
+
+        for (Point p : points) {
+            ArrayList<Noeud> chemin = plateau.donneCheminEntre(pos, p);
+            if (chemin != null && chemin.size() < longueurMin) {
+                longueurMin = chemin.size();
+                cible = p;
+            }
+        }
+        return cible;
     }
 
 }
